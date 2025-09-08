@@ -1,0 +1,20 @@
+{
+  "todos": {
+    "Coordinator": {
+      "1": {
+        "id": "1",
+        "content": "生成所需的视觉资产",
+        "details": "根据文档要求生成以下资产：1. LearnbyTeach Logo (SVG格式) 2. 功能图形1：对话界面展示 3. 功能图形2：教师AI指导界面 4. 功能图形3：知识结构化转换抽象图",
+        "status": "completed",
+        "priority": "high"
+      },
+      "2": {
+        "id": "2",
+        "content": "开发LearnbyTeach落地页",
+        "details": "严格按照文档规范开发落地页，包括：1. 完整的页面结构（Hero、Features、Social Proof、CTA等） 2. 精确的文案内容 3. 视觉设计系统实现（颜色、字体、布局） 4. 响应式设计 5. 集成生成的视觉资产",
+        "status": "completed",
+        "priority": "high"
+      }
+    }
+  }
+}
